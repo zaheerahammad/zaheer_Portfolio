@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zaheer | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f6fc;
+    color:#333;
+}
+
+header{
+    background:#5b21b6;
+    color:white;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:90%;
+    margin:auto;
+    padding:18px 0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ffdd57;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#6d28d9,#9333ea);
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero h2{
+    margin-top:15px;
+    font-size:28px;
+    font-weight:normal;
+}
+
+.hero p{
+    margin-top:20px;
+    max-width:700px;
+    line-height:1.7;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 28px;
+    background:white;
+    color:#6d28d9;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ffdd57;
+}
+
+section{
+    padding:90px 10%;
+}
+
+h2{
+    text-align:center;
+    color:#5b21b6;
+    margin-bottom:35px;
+    font-size:36px;
+}
+
+.about p{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:translateY(-8px);
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#6d28d9;
+    margin-bottom:10px;
+}
+
+.education{
+    text-align:center;
+}
+
+.edu-box{
+    background:white;
+    display:inline-block;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+footer{
+    background:#5b21b6;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+.hero h2{
+font-size:22px;
+}
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:15px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">Zaheer Ahammad</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Hi, I'm Zaheer 👋</h1>
+
+<h2>Java Full Stack Developer | AI & ML Student</h2>
+
+<p>
+Passionate Computer Science student specializing in Artificial Intelligence and Machine Learning. I enjoy building full-stack web applications, AI-powered solutions, and continuously learning new technologies.
+</p>
+
+<a href="#projects" class="btn">View My Work</a>
+
+</div>
+
+</section>
+
+<section id="about" class="about">
+
+<h2>About Me</h2>
+
+<p>
+I am currently pursuing B.Tech in Computer Science (AI & ML). I have experience in Java, Spring Boot, React, MySQL, HTML, CSS, JavaScript, and AI technologies. I enjoy solving real-world problems through software development and continuously improving my programming skills.
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Java</div>
+
+
+<div class="skill">React</div>
+
+
+
+
+<div class="skill">MySQL</div>
+
+<div class="skill">MongoDB</div>
+
+<div class="skill">Git & GitHub</div>
+
+
+
+<div class="skill">Python</div>
+
+<div class="skill">AI / ML</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+
+
+
+
+
+</section>
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="education">
+
+<div class="edu-box">
+
+<h3>B.Tech - Computer Science (AI & ML)</h3>
+
+<p>Madanapalle Institute of Technology and Science</p>
+
+<p>Expected Graduation: 2028</p>
+
+<p>CGPA: 7.6</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<div class="contact">
+
+<p>📧 Email: zaheerahammad11@gmail.com</p>
+
+<p>💻 GitHub: <github class="com">zaheerahammad11</p>
+
+<p>🔗 LinkedIn: linkedin.com/in/zaheerahammad</p>
+
+<p>📍 Andhra Pradesh, India</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Zaheer | Portfolio Website</p>
+
+</footer>
+
+</body>
+</html>
